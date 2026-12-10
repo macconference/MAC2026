@@ -28,7 +28,7 @@ const HomeMain = () => {
             <div className="w-full lg:w-[65%] flex flex-col gap-6 items-center lg:items-start">
               <h1 className="font-bold text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-5xl text-blue-50 dark:text-gray-100 leading-tight max-w-5xl">
                 4th International Conference on <br />
-                Microwave, Antenna and Communication 2026
+                Microwave, Antenna and Communication 2027
               </h1>
 
               <div className="flex flex-col sm:flex-row sm:gap-10 gap-4 mt-4 text-white dark:text-gray-200 font-medium items-center lg:items-start">
@@ -39,7 +39,7 @@ const HomeMain = () => {
                     </span>
                   </Link>
                   <span className="text-sm sm:text-base">
-                    October 23-25, 2026
+                    December 16-17, 2027
                   </span>
                 </div>
 
@@ -50,7 +50,7 @@ const HomeMain = () => {
                     </span>
                   </Link>
                   <span className="text-sm sm:text-base">
-                    MNNIT Allahabad, India
+                    MANIT Bhopal, India
                   </span>
                 </div>
               </div>
@@ -87,23 +87,34 @@ const HomeMain = () => {
           <div className="container mx-auto flex flex-col md:flex-row items-center gap-10">
             <div className="md:w-1/2 text-blue-900 dark:text-gray-100">
               <h1 className="text-4xl md:text-6xl font-bold border-b-4 border-cyan-600 dark:border-cyan-400 pb-4 mb-4">
-                <span className="text-orange-500 dark:text-orange-400">MAC</span>2026
+                <span className="text-orange-500 dark:text-orange-400">MAC</span>2027
               </h1>
               <h2 className="text-lg font-semibold mb-2 dark:text-gray-300">Organised By</h2>
               <p className="text-xl font-bold text-orange-600 dark:text-orange-400">
                 DEPARTMENT OF ELECTRONICS AND COMMUNICATION ENGINEERING,
-                MNNIT ALLAHABAD
+                MANIT BHOPAL
               </p>
               <p className="mt-6 leading-relaxed text-lg text-justify font-medium dark:text-gray-200">
-                Welcome to the 4th International Conference on Microwave, Antenna, and Communication (MAC2026)! Join us in the scenic city of Prayagraj, Uttar Pradesh, India, from October 23-24, 2026, for
-                an enriching experience of knowledge, research and innovation. 
-                MAC 2026 is being organized Department of Electronics and Communication Engineering, MNNIT
-                Allahabad. MAC-2026 serves as a dynamic platform, bringing together researchers,
-                academicians, industry professionals, and startups to showcase their cutting-edge research,
-                share innovative ideas, and explore the emerging trends of Microwave, Antenna and
-                Communication technologies. The conference will feature keynote speeches, invited talks, panel
-                discussions, technical sessions, poster presentations and exhibitions. MAC-2026 is an opportunity
-                to you for collaboration and networking with international experts. We invite you to join us at MAC2026 and be a part of this exciting event!
+                
+Welcome to the 4th International Conference on Microwave, Antenna, and Communication (MAC2027)! Join us in the scenic
+                city of Bhopal, Madhya Pradesh, India, from Dec 16-17, 2027,
+                for an enriching experience of knowledge, research and
+                innovation.Technically sponsored by IEEE MP section, MAC 2027 is
+                 organised by MANIT Bhopal. MAC-2027 serves as a dynamic platform, bringing
+                together researchers, academicians, industry professionals, and
+                startups to showcase their cutting-edge research, share
+                innovative ideas, and explore the emerging trends of Microwave,
+                Antenna and Communication technologies. MAC-2027 will also
+                feature a special track on Young Professionals, Women in
+                Engineering and SIGHT, which will provide opportunities for
+                networking, mentoring and career development. The conference
+                will feature keynote speeches, invited talks, panel discussions,
+                technical sessions, poster presentations and exhibitions. Let us
+                engage in thought-provoking technical sessions, delve into
+                recent developments, and foster collaborative discussions.
+                MAC-2027 is an opportunity to you for collaboration and
+                networking with international experts. We invite you to join us
+                at MAC-2027 and be a part of this exciting event!
               </p>
             </div>
             <div className="md:w-1/2">

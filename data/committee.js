@@ -25,9 +25,9 @@ export const honChairs = [
   },
   {
     title: "Dr.",
-    fullName: "V.N. Mishra",
-    organisation: "IIT B.H.U., Varanasi",
-    profileImage: "/vnmishra.png",
+    fullName: "G.S. Tomar",
+    organisation: "IEEE M.P. Section",
+    profileImage: "/gstomar.png",
   },
 ];
 
@@ -46,9 +46,9 @@ export const genChairs = [
   },
   {
     title: "Prof.",
-    fullName: "Puneet Kumar Mishra",
-    organisation: "U R Rao Satellite Centre, ISRO ",
-    profileImage: "/pkm1.png",
+    fullName: "Dheeraj K. Agarwal",
+    organisation: "MANIT Bhopal ",
+    profileImage: "/dheerajkagarwal.png",
   },
  
 ];
@@ -67,20 +67,20 @@ export const GeneralCoChair = [
     profileImage: "/mm.png",
   },
   {
-    title: "Prof.",
-    fullName: "Deepak Nagaria",
-    organisation: "BIET Jhansi, India",
-    profileImage: "/dpnagaria.png",
-  }
+    title: "Dr.",
+    fullName: "Gaurav Upadhyay ",
+    organisation: "MANIT Bhopal, India",
+    profileImage: "/drgaurav.png",
+  },
 ];
 
 export const ProgramChair = [
   
    {
     title: "Dr.",
-    fullName: "Gaurav Upadhyay ",
-    organisation: "MANIT Bhopal, India",
-    profileImage: "/drgaurav.png",
+    fullName: "Anand Sharma",
+    organisation: "MNNIT Allahabad, India",
+    profileImage: "/dranand.png",
   },
 ];
 
@@ -114,7 +114,7 @@ export const PublicationChair = [
    {
      title: "Dr.",
      fullName: "Piyush Kumar Mishra",
-     organisation: "IISc Bangalore, India",
+     organisation: "IIIT Vadodara, India",
      profileImage: "/piyushkmishra.png",
    },
   {
@@ -227,15 +227,22 @@ export const SponsorshipCoChair = [
 export const FinChairs = [
   {
     title: "Dr.",
-    fullName: "Anand Sharma",
+    fullName: "Atul Kumar",
     organisation: "MNNIT Allahabad, India",
-    profileImage: "/dranand.png",
+    profileImage: "/atulkumarmanit.png",
   },
 ];
 
 // export const OrgChair = [];
 
 export const TPC = [
+  {
+    title: "Dr.",
+    fullName: "Sanotsh Kumar Singh (Chair)",
+    organisation: "MANIT Bhopal, India",
+    profileImage: "/santoshkumarsingh.png",
+  },
+  
   {
     title: "Dr.",
     fullName: "Sandeep Kumar Singh",
@@ -284,12 +291,12 @@ export const TPC = [
     organisation: "NIT Patna",
     profileImage: "/blank.png",
   },
-  {
-    title: "Dr.",
-    fullName: "Akhilesh Mohan",
-    organisation: "IIT Roorkee",
-    profileImage: "/blank.png",
-  },
+  // {
+  //   title: "Dr.",
+  //   fullName: "Akhilesh Mohan",
+  //   organisation: "IIT Roorkee",
+  //   profileImage: "/blank.png",
+  // },
   {
     title: "Dr.",
     fullName: "Niraj Pratap Singh",
@@ -615,12 +622,12 @@ export const PublicityChairs = [
     organisation: "Institute for Infocomm Research, Singapore",
     profileImage: "/blank.png"
   },
-  {
-    title: "Prof.",
-    fullName: "Ghanshyam Singh",
-    organisation: "University of Johannesburg, South Africa",
-    profileImage: "/blank.png"
-  },
+  // {
+  //   title: "Prof.",
+  //   fullName: "Ghanshyam Singh",
+  //   organisation: "University of Johannesburg, South Africa",
+  //   profileImage: "/blank.png"
+  // },
   {
     title: "Prof.",
     fullName: "Shiban K. Koul",
@@ -995,12 +1002,12 @@ export const PublicityChairs = [
     organisation: "IIIT Gwalior",
     profileImage: "/blank.png"
   },
-  {
-    title: "Prof.",
-    fullName: "Ghanshyam Singh",
-    organisation: "University of Johannesburg, South Africa",
-    profileImage: "/blank.png"
-  },
+  // {
+  //   title: "Prof.",
+  //   fullName: "Ghanshyam Singh",
+  //   organisation: "University of Johannesburg, South Africa",
+  //   profileImage: "/blank.png"
+  // },
   {
     title: "Dr.",
     fullName: "K. Subramanian",
@@ -1260,12 +1267,12 @@ export const PublicityChairs = [
     organisation: "NIT Warangal",
     profileImage:"/blank.png",
   },
-  {
-    title: "Dr.",
-    fullName: "Piyush Kumar Mishra",
-    organisation: "IISC Bangalore",
-   profileImage:"/blank.png",
-  },
+  // {
+  //   title: "Dr.",
+  //   fullName: "Piyush Kumar Mishra",
+  //   organisation: "IIIT Vadodara",
+  //  profileImage:"/blank.png",
+  // },
   {
     title: "Dr.",
     fullName: "Dinesh Yadav",
@@ -1343,12 +1350,12 @@ export const PublicityChairs = [
     organisation: "NIT Hamirpur",
  profileImage:"/blank.png",
   },
-  {
-    title: "Dr.",
-    fullName: "Gaurav Upadhyay",
-    organisation: "IT Gopeshwar",
-   profileImage:"/blank.png",
-  },
+  // {
+  //   title: "Dr.",
+  //   fullName: "Gaurav Upadhyay",
+  //   organisation: "IT Gopeshwar",
+  //  profileImage:"/blank.png",
+  // },
   {
     title: "Dr.",
     fullName: "Nand Kishore",

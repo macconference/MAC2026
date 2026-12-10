@@ -110,7 +110,7 @@ const CommitteeSidebar = ({ width, isOpen, setIsOpen }) => {
               onClick={() => handleLinkClick("/Committee#TPC")}
             >
               <div className="block p-1 pl-2 text-gray-900 dark:text-gray-100">
-                Technical Program Committee Chair
+                Technical Program Committee 
               </div>
             </li>
 

@@ -103,7 +103,7 @@ const Committee = () => {
               {renderSection(honChairs, "Honorary Chair", "honchairs")}
               {renderSection(genChairs, "General Chairs", "genchairs")}
               {renderSection(GeneralCoChair, "General Co-Chairs", "gencochair")}
-               {renderSection(TPC, "Technical Program Committee Chairs", "TPC")}
+               {renderSection(TPC, "Technical Program Committee", "TPC")}
               {renderSection(ProgramChair, "Program Chair", "programchairs")}
                {renderSection(FinChairs, "Finance Chair/ Treasurer", "finchairs")}
                 {renderSection(advisorycommittee, "Advisory Committee", "advisorycommittee")}

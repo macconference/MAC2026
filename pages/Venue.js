@@ -24,15 +24,16 @@ const Accommodation = () => {
               marginHeight="0"
               marginWidth="0"
               scrolling="no"
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3607.630879498129!2d81.86363567520296!3d25.493047722149165!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3985323dfd8c5e9d%3A0xf0de3a2730b4d24f!2sMotilal%20Nehru%20National%20Institute%20of%20Technology%20(MNNIT)%2C%20Prayagraj%2C%20Uttar%20Pradesh%20211004!5e0!3m2!1sen!2sin!4v1717886560000!5m2!1sen!2sin"
+              src="https://www.google.com/maps?q=Maulana+Azad+National+Institute+of+Technology,+Bhopal&output=embed"
             ></iframe>
+
             <div className="bg-white dark:bg-gray-800 hover:bg-gray-50 dark:hover:bg-gray-700 relative py-6 rounded shadow-lg dark:shadow-gray-900/50">
               <div className="px-6">
                 <h2 className="title-font text-base font-bold text-gray-900 dark:text-gray-100 tracking-widest">
                   ADDRESS
                 </h2>
                 <p className="mt-1 font-medium text-gray-900 dark:text-gray-200">
-                  MNNIT Allahabad, U.P. India{" "}
+                  MANIT Bhopal, M.P. India{" "}
                 </p>
               </div>
             </div>

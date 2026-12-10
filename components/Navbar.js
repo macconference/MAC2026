@@ -71,7 +71,7 @@ const Navbar = () => {
         <Link href="/">
           <p className="cursor-pointer font-extrabold text-3xl">
             <span className="text-orange-400">MAC</span>
-            <span className="text-white dark:text-gray-200">2026</span>
+            <span className="text-white dark:text-gray-200">2027</span>
           </p>
         </Link>
       </div>

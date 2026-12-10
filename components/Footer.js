@@ -123,7 +123,7 @@ const Footer = () => {
                   <b>EMAIL:</b> ieeemacconference@gmail.com
                 </li>
                 <li className="text-gray-600 dark:text-gray-300 hover:text-gray-800 dark:hover:text-gray-100 ">
-                  <b>PHONE:</b> +91-8004818000
+                  <b>PHONE:</b> +91-7800601025
                 </li>
                 {/*<li className="text-gray-600 hover:text-gray-800">Organizing Secretary, MAC2024</li>
             <li className="text-gray-600 hover:text-gray-800">ECED, MNNIT Allahabad</li>
