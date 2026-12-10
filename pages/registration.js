@@ -35,25 +35,25 @@ const Registration = () => {
                   <th className="text-[13px] sm:text-[15px] md:text-xl p-1 pb-2 dark:text-gray-200">
                     <div>
                       Early Bird
-                      <div className="text-[10px] sm:text-[12px] md:text-[14px]">
+                      {/* <div className="text-[10px] sm:text-[12px] md:text-[14px]">
                         (Till September 20, 2026)
-                      </div>
+                      </div> */}
                     </div>
                   </th>
                   <th className="text-[13px] sm:text-[15px] md:text-xl p-1 pb-2 dark:text-gray-200">
                     <div>
                       Regular Registration
-                      <div className="text-[10px] sm:text-[12px] md:text-[14px]">
+                      {/* <div className="text-[10px] sm:text-[12px] md:text-[14px]">
                         (21 September–10 October, 2026)
-                      </div>
+                      </div> */}
                     </div>
                   </th>
                   <th className="text-[13px] sm:text-[15px] md:text-xl p-1 pb-2 dark:text-gray-200">
                     <div>
                       On Spot Registration
-                      <div className="text-[10px] sm:text-[12px] md:text-[14px]">
+                      {/* <div className="text-[10px] sm:text-[12px] md:text-[14px]">
                         (After 11 October, 2026)
-                      </div>
+                      </div> */}
                     </div>
                   </th>
                 </tr>
@@ -201,26 +201,26 @@ const Registration = () => {
                 <th className="text-[13px] sm:text-[15px] md:text-xl p-1 pb-2 dark:text-gray-200">
                   <tr>
                     Early Bird
-                    <tr className="text-[10px] sm:text-[12px] md:text-[14px]">
+                    {/* <tr className="text-[10px] sm:text-[12px] md:text-[14px]">
                       (Till September 20, 2026)
-                    </tr>
+                    </tr> */}
                   </tr>
                 </th>
 
                 <th className="text-[13px] sm:text-[15px] md:text-xl p-1 pb-2 dark:text-gray-200">
                   <tr>
                     Regular Registration
-                    <tr className="text-[10px] sm:text-[12px] md:text-[14px]">
+                    {/* <tr className="text-[10px] sm:text-[12px] md:text-[14px]">
                       (21 September-10 October, 2026)
-                    </tr>
+                    </tr> */}
                   </tr>
                 </th>
                 <th className="text-[13px] sm:text-[15px] md:text-xl p-1 pb-2 dark:text-gray-200">
                   <tr>
                     On Spot Registration
-                    <tr className="text-[10px] sm:text-[12px] md:text-[14px]">
+                    {/* <tr className="text-[10px] sm:text-[12px] md:text-[14px]">
                       (After 21 October, 2026)
-                    </tr>
+                    </tr> */}
                   </tr>
                 </th>
               </tr>

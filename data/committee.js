@@ -238,7 +238,7 @@ export const FinChairs = [
 export const TPC = [
   {
     title: "Dr.",
-    fullName: "Sanotsh Kumar Singh (Chair)",
+    fullName: "Sanotsh Kumar Singh",
     organisation: "MANIT Bhopal, India",
     profileImage: "/santoshkumarsingh.png",
   },
