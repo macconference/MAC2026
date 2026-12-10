@@ -9,7 +9,7 @@ export default function Home() {
   return (
     <div id="main" className="relative ">
       <Head>
-        <title>MAC2026 </title>
+        <title>MAC2027 </title>
         <meta name="description" content="MAC-2026" />
         <link rel="icon" href="/icon2.png" />
       </Head>
