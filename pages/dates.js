@@ -82,7 +82,7 @@ const Dates = () => {
                    On Spot Registration
                   </td>
                   <td className="text-center px-4 py-2 border border-black dark:border-gray-400 w-4/12 text-gray-900 dark:text-gray-100">
-                   only 16 December, 2027
+                   16 December, 2027
                   </td>
                 </tr>
                 {/* <tr>

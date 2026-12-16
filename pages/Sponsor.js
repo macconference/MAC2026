@@ -27,7 +27,7 @@ const Sponsor = () => {
             resources to make a significant contribution to the success of MAC 2027. We offer a variety of
             sponsorship levels, including Spotlight, Diamond, Platinum, Gold, Silver, and Start-UPs tiers.
             Each level provides unique benefits tailored to your specific marketing objectives. Looking
-            forward to see you in the MAC 2027, at MNNIT Allahabad, Uttar Pradesh, India.
+            forward to see you in the MAC 2027, at MANIT Bhopal, Madhya Pradesh, India.
           </p>
 
           {/* ------ SPONSORSHIP TIERS SECTION ADDED HERE ------- */}
@@ -129,7 +129,7 @@ const Sponsor = () => {
           <br />
           <br />
           <p className="text-center italic dark:text-gray-200">
-            Looking forward to seeing you in the MAC 2027, at Prayagraj.
+            Looking forward to seeing you in the MAC 2027 at MANIT Bhopal.
           </p>
         </div>
       </div>
